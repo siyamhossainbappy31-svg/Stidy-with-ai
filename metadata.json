@@ -1,0 +1,6 @@
+{
+  "name": "StudyServer",
+  "description": "An immersive 3D coding server room AI study helper that explains any Bangla or English question in simple Bangla with examples.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
